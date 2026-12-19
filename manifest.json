@@ -1,0 +1,10 @@
+{
+  "id": "block-to-base",
+  "name": "Block to Base",
+  "version": "1.1.1",
+  "minAppVersion": "1.9.0",
+  "author": "HibernalGlow",
+  "authorUrl": "https://github.com/HibernalGlow",
+  "description": "Add editor blocks to Bases databases from the context menu, with block embeds, folding, note extraction, and optional Dragger actions.",
+  "isDesktopOnly": false
+}
